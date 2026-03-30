@@ -1,0 +1,11 @@
+ultralytics
+roboflow
+gdown
+inference-gpu
+supervision
+git+https://github.com/roboflow/sports.git
+streamlit
+opencv-python-headless
+numpy
+Pillow
+tqdm
